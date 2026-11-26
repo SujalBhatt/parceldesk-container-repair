@@ -6,4 +6,4 @@ if docker container inspect parceldesk-ca4 >/dev/null 2>&1; then
 fi
 
 docker run -d --name parceldesk-ca4 -p 8080:8000 \
-    -e APP_MDOE=production parceldesk:ca4
+    -e APP_MODE=production parceldesk:ca4
